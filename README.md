@@ -61,13 +61,6 @@ Explore the `frontend`, `backend`, and `database` directories for their respecti
 - Additional administrative features
 - Improved security and scalability
 
-## 👨‍💻 Author
-
-**Arnav Tomar**
-
-- GitHub: [@ArnavTomar18](https://github.com/ArnavTomar18)
-- Portfolio: [arnavtomar.site](https://arnavtomar.site)
-
 ## 📄 License
 
 This project is available for educational and development purposes. Add an appropriate open-source license if you intend to distribute it.
